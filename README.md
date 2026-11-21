@@ -1,2 +1,2 @@
 - 👋 Hi, I’m @Briannzau
-- 🌱 I’m currently working on some fun side projects
+- 🌱 Currently working on some fun side projects
