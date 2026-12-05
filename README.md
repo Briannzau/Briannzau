@@ -10,10 +10,6 @@ Most GTM teams don't have an AI problem. They have a workflow problem.
 
 LLMs and AI agents, MCP, BigQuery, Next.js, Vercel, Supabase, workflow automation
 
-### On the side
-
-I build my own stack too: a personal command center for money, email and calendar, and a glass-style design system I'm getting ready to open-source.
-
 ### Find me
 
 [LinkedIn](https://www.linkedin.com/in/briannzau) · Houston, TX
