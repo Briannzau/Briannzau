@@ -8,7 +8,7 @@ Most GTM teams don't have an AI problem. They have a workflow problem.
 
 ### What I work with
 
-LLMs and AI agents, MCP, BigQuery, Next.js, Vercel, Supabase, workflow automation
+LLMs and AI agents, MCP, BigQuery, Next.js, AWS, Vercel, Supabase
 
 ### Find me
 
