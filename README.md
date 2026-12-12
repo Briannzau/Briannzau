@@ -1,15 +1,19 @@
-# Brian Nzau
+# Hey, I'm Brian 👋
 
-**AI for GTM.** I lead custom AI work at revlogic, building the AI systems modern GTM teams run on.
+I build AI systems, mostly for go-to-market teams. I lead AI strategy and solutions at revlogic, and I came up through sales and partnerships, so I build for the people carrying a number.
 
-My team and I build GTM brains that pull CRM, calls, email and content into one source of truth, AI coaching and certification platforms, value tools buyers can actually check, and outbound engines that flag buying signals to reps automatically.
+Most of what I make takes data that's sprawled across a dozen tools and turns it into something people can actually use: workflows, agents and apps that do the busywork so teams can spend their time on the work that matters.
 
-Most GTM teams don't have an AI problem. They have a workflow problem.
+Off the clock I'm usually building something of my own and sharing what I learn along the way. Right now that's **Glass Kit**, a design system for glassy dashboards, and a **personal context engine** that gives every AI tool I use the same memory.
 
-### What I work with
+### Things I build with
 
-LLMs and AI agents, MCP, BigQuery, Next.js, AWS, Vercel, Supabase
+- **AI:** Claude and the Anthropic API, OpenAI, MCP servers, agents, evals
+- **App:** TypeScript, React, Next.js, Tailwind, Python
+- **Data:** BigQuery, Postgres, Supabase, ETL and sync pipelines
+- **Infra:** Vercel, AWS, GitHub Actions
+- **GTM stack:** CRMs, call recording, enrichment, sequencing and Slack apps, wired together
 
-### Find me
+### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/briannzau) · Houston, TX
+Want to talk AI for GTM? [Let's connect on LinkedIn](https://www.linkedin.com/in/briannzau). · Houston, TX
