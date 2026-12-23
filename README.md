@@ -8,7 +8,7 @@ Off the clock I'm usually building something of my own and sharing what I learn 
 
 ### Open source
 
-**[flyweight](https://github.com/Briannzau/flyweight)**: small skills that hit above their weight. Nine plain-Markdown skills that make an AI agent cheaper to run and better at the work, written for any agent.
+**[flyweight](https://github.com/Briannzau/flyweight)**: skills that keep your AI agent light on its feet. Nine plain-Markdown skills that make an AI agent cheaper to run and better at the work, written for any agent.
 
 Still in the works: **Glass Kit**, a design system for glassy dashboards, and a **personal context engine** that gives every AI tool I use the same memory.
 
