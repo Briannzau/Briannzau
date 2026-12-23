@@ -4,7 +4,13 @@ I build AI systems, mostly for go-to-market teams. I lead AI strategy and soluti
 
 Most of what I make takes data that's sprawled across a dozen tools and turns it into something people can actually use: workflows, agents and apps that do the busywork so teams can spend their time on the work that matters.
 
-Off the clock I'm usually building something of my own and sharing what I learn along the way. Right now that's **Glass Kit**, a design system for glassy dashboards, and a **personal context engine** that gives every AI tool I use the same memory.
+Off the clock I'm usually building something of my own and sharing what I learn along the way.
+
+### Open source
+
+**[flyweight](https://github.com/Briannzau/flyweight)**: small skills that hit above their weight. Nine plain-Markdown skills that make an AI agent cheaper to run and better at the work, written for any agent.
+
+Still in the works: **Glass Kit**, a design system for glassy dashboards, and a **personal context engine** that gives every AI tool I use the same memory.
 
 ### Things I build with
 
@@ -16,4 +22,4 @@ Off the clock I'm usually building something of my own and sharing what I learn 
 
 ### Say hi
 
-Want to talk AI for GTM? [Let's connect on LinkedIn](https://www.linkedin.com/in/briannzau). · Houston, TX
+Want to talk AI for GTM? [Let's connect on LinkedIn](https://www.linkedin.com/in/briannzau). · [briannzau.com](https://www.briannzau.com) · Houston, TX
