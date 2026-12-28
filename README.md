@@ -10,7 +10,9 @@ Off the clock I'm usually building something of my own and sharing what I learn 
 
 **[flyweight](https://github.com/Briannzau/flyweight)**: skills that keep your AI agent light on their feet. Nine plain-Markdown skills that make an AI agent cheaper to run and better at the work, written for any agent.
 
-Still in the works: **Glass Kit**, a design system for glassy dashboards, and a **personal context engine** that gives every AI tool I use the same memory.
+**[Glass Kit](https://github.com/Briannzau/glass-kit)**: liquid glass panels, nine live 3D backgrounds, 13 themes and dashboards people can rearrange, for React and Tailwind. One command adds it to your app. [See the demo](https://glass-kit-demo.vercel.app).
+
+Still in the works: a **personal context engine** that gives every AI tool I use the same memory.
 
 ### Things I build with
 
